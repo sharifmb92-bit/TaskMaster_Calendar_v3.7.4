@@ -10,7 +10,7 @@ const firebaseConfig = {
     messagingSenderId: "628005433300",
     appId: "1:628005433300:web:b6a39ed06922a34de07041"
 };
-const vapidKey = "BGClAqG08mtup_uhnNeCjWeJdZfLU-pnmrEpfXbkKf6uVTRjAAdu-4PO1ASiuA-UOvyXvBiswDxpauthHiGw37I";
+const vapidKey = "BOXeSsa4cYjgGPOBSNE74FnBcgqZHdiZtDGKVJXD5RWM-tu1Ck8CcbiehJqKl15KEAG6G6vy-4mK81qv6VakXCY";
 
 firebase.initializeApp(firebaseConfig);
 const fbAuth = firebase.auth();
